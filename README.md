@@ -1,4 +1,4 @@
-![Author](https://img.shields.io/badge/Author-mohankalimuthu-563D7C?logo=github&logoColor=white)
+![Author](https://img.shields.io/badge/Author-mohankalimuthu-563D7C?logo=github&logoColor=white) 
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
